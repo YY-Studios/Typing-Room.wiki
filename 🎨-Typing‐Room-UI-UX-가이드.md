@@ -43,3 +43,80 @@
 ---
 
 **Tip:** 2026년 디자인의 핵심은 **'완벽함'보다는 '개성 있는 불완전함'**입니다. AI가 제안하는 파격적인 레이아웃을 두려워하지 말고 시도해 보세요!
+
+---
+
+# ⭐ 주요 10대 디자인 트렌드
+
+<img width="880" height="473" alt="image" src="https://github.com/user-attachments/assets/d14dcecd-5cd2-4c89-9684-ced4b45b54b5" />
+
+*   **나이브 디자인 (Naive Design):** 어린이의 낙서나 서툰 그림체에서 영감을 얻은 스타일입니다. 전문적인 디자인 맥락에 흔들리는 손글씨, 고르지 않은 모양, 단순한 낙서 등을 결합하여 완벽함보다는 정서적 유대감과 유머를 강조합니다.
+
+<img width="890" height="482" alt="image" src="https://github.com/user-attachments/assets/049bdcb1-c414-4623-a64c-1186454a14eb" />
+<img width="932" height="526" alt="image" src="https://github.com/user-attachments/assets/c88b178d-312d-4a7a-be37-b45f6f21ff49" />
+
+*   **트린켓 디자인 (Trinket Design):** '수집품 카탈로그' 또는 '인덱스 디자인'으로도 불립니다. 사물들을 마치 아카이브의 표본처럼 평면 배경 위에 격자(Grid) 형태로 배치하며, 각 사물에 번호를 매기거나 라벨을 붙이기도 합니다.
+
+*   **그레이니 블러 (Grainy Blur - 메가 트렌드):** 질감이 있는 입자(Grain)와 부드러운 블러를 활용하며 4가지 하위 스타일로 나뉩니다.
+
+<img width="890" height="487" alt="image" src="https://github.com/user-attachments/assets/59914af7-7047-4003-97e5-efa4d2361c95" />
+
+*   **그래디언트 레이아웃:** 큰 그래디언트 영역을 레이아웃의 구조적 블록으로 사용합니다.
+
+<img width="885" height="471" alt="image" src="https://github.com/user-attachments/assets/164f7476-4105-46d5-89b1-b039a00480ce" />
+
+*   **퍼지 그래디언트 생명체:** 그래디언트를 활용해 반은 인형 같고 반은 사이키델릭한 귀여운 캐릭터를 만듭니다.
+<img width="893" height="479" alt="image" src="https://github.com/user-attachments/assets/319d8899-3ea4-4804-b598-d571bcbda7bf" />
+
+*   **애시드 블러 (Acid Blur):** 손으로 만든 듯한 거친 스프레이 질감과 강렬한 네온 컬러를 사용합니다.
+
+<img width="894" height="498" alt="image" src="https://github.com/user-attachments/assets/5388a97a-d8cd-4308-954f-b40a01926625" />
+
+*   **에테리얼 플로럴:** 꽃 이미지가 파스텔톤 그래디언트로 녹아드는 듯한 몽환적인 스타일입니다.
+
+<img width="897" height="491" alt="image" src="https://github.com/user-attachments/assets/ddcbac84-3651-4ce6-ad8c-afb2a8d1db75" />
+
+*   **타입 콜라주 (Type Collage):** 타이포그래피가 디자인의 주인공이 되는 스타일입니다. 글자를 늘리거나 왜곡하고 서로 겹쳐서 레이아웃을 압도하며, 가독성보다 에너지와 리듬감을 중시합니다.
+
+<img width="905" height="514" alt="image" src="https://github.com/user-attachments/assets/42bbacd6-88be-478e-9f87-948db3cd2ec6" />
+
+*   **펑크 그런지 (Punk Grunge):** 90년대 DIY 문화와 복사기(Xerox) 질감을 재현합니다. 거친 콜라주, 낙서, 왜곡된 폰트를 사용하여 정제되지 않은 반항적인 에너지를 전달합니다.
+
+<img width="896" height="479" alt="image" src="https://github.com/user-attachments/assets/8745547d-5072-4d47-8c81-66f26930ff36" />
+
+*   **시그널 그래픽 (Signal Graphic):** 80-90년대 MTV 전성기의 실험적 모션 디자인에서 영감을 받았습니다. 폭발하는 로고, 투박한 3D 오브젝트(구체, 튜브), 초고채도의 전자기적 컬러 팔레트가 특징입니다.
+
+<img width="876" height="472" alt="image" src="https://github.com/user-attachments/assets/d933a5de-3bc0-49da-ba77-595c7141b261" />
+
+
+*   **블루프린트 디자인 (Blueprint Design):** 설계도, 특허 도면, 건축 계획서의 시각 언어를 차용합니다. 정교한 선화, 주석, 모눈종이 그리드, 모노스페이스 폰트를 사용해 공학적인 느낌을 줍니다.
+
+<img width="908" height="475" alt="image" src="https://github.com/user-attachments/assets/b8bf1c43-366c-421f-8652-73f18c4056a5" />
+
+*   **디스토티드 포트레이트 (Distorted Portrait):** 인물의 얼굴이나 신체를 기괴하게 늘리거나 왜곡하여 surreal(초현실적)하거나 유머러스한 느낌을 줍니다. 캐리커처와 디지털 필터 감성이 섞인 기억에 남는 비주얼을 만듭니다.
+
+<img width="891" height="461" alt="image" src="https://github.com/user-attachments/assets/e00c6e27-1b7d-460f-b3c9-b3d020472d20" />
+
+*   **퓨처 미디벌 (Future Medieval):** 중세의 미학(블랙레터 서체, 기사, 고서 테두리)과 현대적인 디지털 질감 및 AI 패턴을 결합합니다. 과거의 신비주의를 통해 미래를 상상하는 독특한 분위기를 자아냅니다.
+
+<img width="893" height="487" alt="image" src="https://github.com/user-attachments/assets/230d696a-e7fe-4760-b71c-7471f11b1ff1" />
+
+*   **감시 디자인 (Surveillance Design):** CCTV 오버레이, 생체 인식 스캔, 적외선 팔레트 등 통제 시스템의 시각적 요소를 활용합니다. 타임스탬프, 데이터 그리드, 저해상도 픽셀 왜곡을 통해 기계가 보는 듯한 미래적인 느낌을 줍니다.
+
+### 2. 라이징 트렌드 (Honorable Mentions)
+
+<img width="872" height="455" alt="image" src="https://github.com/user-attachments/assets/c550a0a5-3376-4946-adf5-612c2e674a00" />
+
+<img width="906" height="490" alt="image" src="https://github.com/user-attachments/assets/2252c6b2-a2f1-41a1-8f71-722022080ec3" />
+
+*   **키드코어 (Kidcore):** 90년대 장난감 문화(다마고치, 스티커 팩 등)의 폭발적인 에너지를 재현합니다. 스타버스트 배경, 버블 폰트, 반짝이는 플라스틱 질감 등 화려하고 압도적인 즐거움을 강조합니다.
+
+<img width="877" height="466" alt="image" src="https://github.com/user-attachments/assets/da848a16-7e48-4baf-8cc6-7782ce5f92bd" />
+
+*   **AI 추상화 (AI Abstract Art):** AI가 생성하는 특유의 기괴하고 결함 있는(glitchy) 품질을 의도적으로 드러냅니다. 왜곡된 해부학적 구조와 엉킨 형태 등 기계적인 불완전함을 예술적 요소로 활용합니다.
+
+<img width="850" height="469" alt="image" src="https://github.com/user-attachments/assets/8560854c-9fff-4db8-9272-f558104e675f" />
+
+*   **프루티거 애로우 (Frutiger Arrow):** 2000년대 초반의 낙관적인 미래주의 디자인(Windows Vista 등)을 재현합니다. 유리 질감의 버튼, 반투명한 UI 레이어, 그리고 푸른 하늘과 물 같은 자연 요소가 기술과 공존하는 유토피아적 감성입니다.
+
+이 트렌드들은 현대의 **깨끗하고 미니멀한 디자인에 대한 반작용**으로, 더욱 **인간적이고, 유머러스하며, 때로는 혼란스러운 에너지**를 지향하고 있습니다.
