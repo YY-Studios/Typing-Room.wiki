@@ -18,6 +18,8 @@ Claude Code를 이 프로젝트에서 최대한 활용하기 위한 자동화 �
 | `ai-generated-to-component.md` | Google AI Studio 등 AI 생성 코드 → 프로젝트 변환 워크플로우 |
 | `accessibility.md` | 시맨틱 HTML, ARIA, 키보드 네비게이션, 색상 대비 기준 |
 | `responsive.md` | 모바일 퍼스트, 터치 타겟, 브레이크포인트 기준 |
+| `kidcore-design.md` | 키드코어 디자인 시스템 — 컬러, 타이포, 카드/버튼/태그 스타일 원칙 |
+| `pub-only.md` | 퍼블 작업 규칙 — mock 데이터, TODO 주석, 스토어 연결 금지 |
 
 ### Hooks (`.claude/settings.json`)
 클로드가 특정 행동을 할 때 자동으로 실행되는 명령어입니다.
@@ -37,6 +39,10 @@ Claude Code를 이 프로젝트에서 최대한 활용하기 위한 자동화 �
 | `/new-slice` | FSD 슬라이스 스캐폴딩 — 레이어·이름 입력받고 구조 생성 |
 | `/a11y` | 현재 컴포넌트 접근성 감사 — ARIA, 키보드, 대비 등 리포트 |
 | `/responsive` | 현재 컴포넌트 반응형 이슈 감사 — 고정 너비, 터치 타겟 등 리포트 |
+| `/pub` | 퍼블 전용 모드로 컴포넌트 구현 — mock 데이터, 키드코어 디자인, barrel export 자동화 |
+| `/kidcore` | 키드코어 UI 섹션 스캐폴딩 — card / section / page 유형 선택 |
+| `/connect` | 퍼블 완료 컴포넌트의 TODO 주석을 실제 스토어/API로 연결 |
+| `/ship` | 작업 마무리 — 이슈 생성 → 커밋 → PR → 위키 업데이트 |
 
 ### MCP 서버 (`.mcp.json`)
 클로드가 외부 도구에 직접 접근할 수 있게 연결된 서버입니다.

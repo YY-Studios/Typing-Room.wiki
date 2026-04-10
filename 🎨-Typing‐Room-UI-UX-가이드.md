@@ -3,6 +3,34 @@
 
 이 문서는 **AI Studio**를 활용하여 Typing-Room에 최신 디자인 트렌드인 **나이브 디자인, 트린켓, 키드코어** 등을 효과적으로 적용하는 방법을 가이드합니다.
 
+## 0. 공통 UI 컴포넌트 (`src/shared/ui/`)
+
+새 UI를 만들 때 먼저 아래 컴포넌트를 확인한다. **없을 때만 새로 만든다.**
+
+| 컴포넌트 | import | 주요 props |
+|----------|--------|------------|
+| `Button` | `@/shared/ui` | `variant` (primary/secondary/danger/ghost/dark), `size`, `isTab`+`isActive` |
+| `Input` | `@/shared/ui` | `icon`, `rightIcon`, `error`, `errorMsg`, forwardRef 지원 |
+| `NoData` | `@/shared/ui` | `emoji`, `message`, `description` |
+| `Pagination` | `@/shared/ui` | `currentPage`, `totalPages`, `onPageChange` |
+| `Modal` | `@/shared/ui` | `modal.alert()` / `modal.confirm()` / `modal.danger()` / `modal.custom()` |
+
+### Modal 사용 예시
+```ts
+// 명령형 (어디서든)
+const confirmed = await modal.danger('삭제할까요?', {
+  emoji: '🗑️', title: '확인', confirmText: '삭제', cancelText: '취소'
+});
+
+// 선언형 (컴포넌트 안)
+const { open, close } = useModal();
+```
+
+### 컴포넌트 우선순위
+`shared/ui` → `shadcn/ui` → `tailwind-variants(tv())`
+
+---
+
 ## 1. AI Studio 기반 '치트키' 워크플로우
 가장 높은 퀄리티의 UI 코드를 얻는 비결은 단순히 텍스트만 입력하는 것이 아니라, **시각적 가이드(비디오)를 프롬프트에 직접 포함**하는 것입니다.
 
