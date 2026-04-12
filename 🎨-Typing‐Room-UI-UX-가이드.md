@@ -148,3 +148,40 @@ const { open, close } = useModal();
 *   **프루티거 애로우 (Frutiger Arrow):** 2000년대 초반의 낙관적인 미래주의 디자인(Windows Vista 등)을 재현합니다. 유리 질감의 버튼, 반투명한 UI 레이어, 그리고 푸른 하늘과 물 같은 자연 요소가 기술과 공존하는 유토피아적 감성입니다.
 
 이 트렌드들은 현대의 **깨끗하고 미니멀한 디자인에 대한 반작용**으로, 더욱 **인간적이고, 유머러스하며, 때로는 혼란스러운 에너지**를 지향하고 있습니다.
+---
+
+## 테마 시스템
+
+### 핵심 개념
+
+**테마 = 소리 + 키보드 스타일 + 배경 데코**
+
+스토어에서 유저가 고르는 건 "소리(테마)"이다. 소리를 선택하면 키보드 색상과 배경 데코가 함께 적용된다.
+
+### 현재 테마 목록
+
+| slug | 이름 | 배경 데코 |
+|------|------|----------|
+| duzzoncu | 두쫀쿠 | character.png |
+| honey | 허니 | bear.png, bee.png |
+| pudding | 푸딩 | girl.png, pudding.png |
+| ice | 아이스 | snowflake.png, penguin-1/2.png |
+
+### 에셋 구조
+
+```
+public/deco/{slug}/   — 배경 데코 PNG
+public/sounds/{slug}/ — 소리 WAV
+```
+
+### 배경 데코 컴포넌트
+
+- 위치: `src/features/screen/ui/DecoBg.tsx`
+- `DECO_MAP` 객체에 테마별 이미지 경로 + 위치/크기/투명도 정의
+- `pointer-events-none fixed inset-0 -z-10 overflow-hidden hidden lg:block`
+- PC(lg+)에서만 표시, 모바일에서는 숨김
+
+### 스토어
+
+- `useUnlockStore`의 `activeThemeId` 하나로 관리
+- 키보드/소리 탭 없이 **테마 단일 목록**

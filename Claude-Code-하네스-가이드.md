@@ -20,6 +20,10 @@ Claude Code를 이 프로젝트에서 최대한 활용하기 위한 자동화 �
 | `responsive.md` | 모바일 퍼스트, 터치 타겟, 브레이크포인트 기준 |
 | `kidcore-design.md` | 키드코어 디자인 시스템 — 컬러, 타이포, 카드/버튼/태그 스타일 원칙 |
 | `pub-only.md` | 퍼블 작업 규칙 — mock 데이터, TODO 주석, 스토어 연결 금지 |
+| `theme-system.md` | 테마 시스템 — 소리+키보드+배경 데코 통합, 테마 추가 체크리스트 |
+| `supabase-schema.md` | DB 테이블 스키마 (themes, theme_sounds, theme_decos 등) |
+| `shared-ui-first.md` | 공통 UI 컴포넌트 우선 사용 규칙 |
+| `wiki-sync.md` | 위키 업데이트 규칙 |
 
 ### Hooks (`.claude/settings.json`)
 클로드가 특정 행동을 할 때 자동으로 실행되는 명령어입니다.
